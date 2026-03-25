@@ -1,0 +1,7 @@
+wordfreq
+sudachipy
+sudachidict_core
+jaconv
+transformers
+sentencepiece
+torch
