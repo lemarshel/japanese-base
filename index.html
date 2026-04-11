@@ -38,6 +38,14 @@
           <button id="toggleEnglish" class="chip active">English gloss</button>
         </div>
       </div>
+      <div class="filter-block">
+        <div class="filter-title">News</div>
+        <div class="filter-row news-controls">
+          <select id="newsChannel" class="news-select"></select>
+          <select id="newsQuality" class="news-select"></select>
+          <button id="watchNews" class="chip active">Watch</button>
+        </div>
+      </div>
     </section>
 
     <section class="table-wrap">
@@ -58,6 +66,16 @@
     </section>
   </div>
 
+  <div id="newsOverlay" class="overlay">
+    <div class="modal">
+      <button id="closeNews" class="close">×</button>
+      <h2>Japanese News</h2>
+      <video id="newsPlayer" controls playsinline></video>
+      <p class="modal-note">If a stream does not play, try another channel or quality.</p>
+    </div>
+  </div>
+
+  <script src="channels.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

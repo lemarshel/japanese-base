@@ -127,6 +127,19 @@ button.ghost {
   gap: 8px;
 }
 
+.news-controls {
+  align-items: center;
+}
+
+.news-select {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
 .chip {
   background: var(--chip);
   padding: 6px 10px;
@@ -179,6 +192,64 @@ tbody td.word {
 
 .col-kana, .col-romaji, .col-english {
   color: var(--muted);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.65);
+  z-index: 50;
+  padding: 24px;
+}
+
+.overlay.open {
+  display: flex;
+}
+
+.modal {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  width: min(960px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+
+.modal h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.modal video {
+  width: 100%;
+  background: #000;
+  border-radius: 12px;
+  max-height: 70vh;
+}
+
+.modal-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 18px;
+  line-height: 1;
 }
 
 @media (max-width: 900px) {
